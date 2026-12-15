@@ -15,7 +15,6 @@ cleanup:
   - /include
   - /share/man
 modules:
-  - shared-modules/SDL2/SDL2_image.json
   - name: pipewalker
     buildsystem: meson
     config-opts:
@@ -26,17 +25,12 @@ modules:
     sources:
       - type: git
         url: https://github.com/artemsen/pipewalker
-        tag: 'v1.1'
-        commit: 72c4cfa37c48a60aebcd537061163ccb3eabc806
+        tag: 'v1.2'
+        commit: 5e1736c6a697d7844c77bfe23e2bd26d5200fde3
         x-checker-data:
           type: git
           tag-pattern: "^v([\\d.]+)$"
           is-main-source: true
-      - type: patch
-        paths:
-         - patches/0002-no-games-subdir-for-data.patch
-         - patches/0003-fix-levels-being-already-solved.patch
-         - patches/0004-missing-includes.patch
       - type: file
         path: io.sourceforge.pipewalker.PipeWalker.png
       - type: file
